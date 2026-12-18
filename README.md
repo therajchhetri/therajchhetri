@@ -1,0 +1,17 @@
+### Hi, I'm Raj 👋
+
+I'm a full stack engineer in India. Most of my work is Python backends (FastAPI, Django) with React on the front, and I've been shipping production software for over five years.
+
+I'm building [CiteBeam](https://citebeam.io), a tool that shows what ChatGPT, Gemini and Claude say about your brand, which pages they cite, and where they name a competitor instead of you. It's open core and you can self-host it. It launches on 2 January 2027.
+
+I also send fixes to open-source projects I use, mostly trading and quant libraries, data tools and LLM tooling. Recently merged:
+
+- [oshi/oshi #4033](https://github.com/oshi/oshi/pull/4033): tests for the Windows CPU utility multiplier
+- [AI4Finance-Foundation/FinRL #1514](https://github.com/AI4Finance-Foundation/FinRL/pull/1514): the fee model now applies the commission rate
+- [nteract/testbook #172](https://github.com/nteract/testbook/pull/172): injected cells are removed even when their code raises
+
+Still in review: ClickHouse (JDBC and SQLAlchemy), XChange, neuralforecast, Riskfolio-Lib and openalgo.
+
+Day to day I use Python, FastAPI, Django, PostgreSQL, React, TypeScript, Docker, pytest and Playwright.
+
+You can find me at [rajchhetri.com](https://rajchhetri.com) and on X as [@therajchhetri](https://x.com/therajchhetri).
